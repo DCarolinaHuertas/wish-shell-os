@@ -1,0 +1,7 @@
+total 80
+drwxr-xr-x 1 root root  4096 Jun  8 14:44 .
+drwx------ 1 root root  4096 Jun  8 14:40 ..
+-rw-r--r-- 1 root root  4096 Jun  8 14:09 README.md
+-rw-r--r-- 1 root root     0 Jun  8 14:44 reporte.txt
+-rwxr-xr-x 1 root root 17080 Jun  8 13:34 wish
+-rw-r--r-- 1 root root  5081 Jun  8 14:10 wish.c
